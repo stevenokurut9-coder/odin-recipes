@@ -1,8 +1,14 @@
 # odin-recipes
 project 1
 this is the first project in my web develpment career
-i expect to demonstrate how to write a basic webpage design include attached images with good structure outline
-after successfully finishing this project, i will have demonstrated use of elements, attributes and void elements.
-i will have also demonstrated a good application of links and images on the web and good base knowledge of html-boilerplate
-obtained an absolute link for image of prepared mukene from google "[https://images.unsplash.com/photo-1604908176997-431a7c06c6c0](https://images.unsplash.com/photo-1604908176997-431a7c06c6c0)
+by the end of the project i expect the following
+to design a basic boiler plate with the necessary elements and their attributes
+to open and close tags adequately and understand the errors that may arise incase i faile to close a tag
+to demonstrate an understanding of void tags especially <img> tag
+to write basic commit messages and try to adopt to regular commiting of work
+to demonstrate well pushing skills of project from vs code to the github repository/
+to demonstrate an understanding of different levels of heading tags h1 to h6 where necessary
+to demonstrate proper use of unordered as well as ordered lists
+to demonstrate an understanding of absolute and relative links and apply them to complete the project
+to upload and publish my first odin project
 "
